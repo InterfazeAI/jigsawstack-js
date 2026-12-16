@@ -8,7 +8,7 @@ on:
 jobs:
   npm-publish:
     name: Publish to NPM
-    runs-on: ubuntu-latest
+    runs-on: warp-ubuntu-latest-x64-2x
     permissions:
       contents: read
       id-token: write
@@ -37,7 +37,7 @@ jobs:
 
   jsr-publish:
     name: Publish to JSR
-    runs-on: ubuntu-latest
+    runs-on: warp-ubuntu-latest-x64-2x
     permissions:
       contents: read
       id-token: write
